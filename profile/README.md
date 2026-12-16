@@ -1,9 +1,9 @@
 # abap-documents
 
-Open-source ABAP libraries for PDF, Word, e-invoices and labels.
+Build Documents Purely in ABAP: PDF, Word, E-Invoices and Labels.
 
-Documents written and read in plain ABAP - without Adobe Document Services, without a cloud
-service, without middleware.
+Open-source libraries that write and read documents in plain ABAP - without Adobe Document
+Services, without a cloud service, without middleware.
 
 ## Projects
 
