@@ -1,0 +1,33 @@
+# abap-documents
+
+Open-source ABAP libraries for PDF, Word, e-invoices and labels.
+
+Documents written and read in plain ABAP - without Adobe Document Services, without a cloud
+service, without middleware.
+
+## Projects
+
+| Project | What it does | Status |
+| --- | --- | --- |
+| [abap-pdf](https://github.com/abap-util/abap-pdf) | PDF forms, tables, barcodes, PDF/A, ZUGFeRD files, a start from an Adobe form | Available |
+| [abap-einvoice](https://github.com/abap-documents/abap-einvoice) | Create, read and validate e-invoices: XRechnung, ZUGFeRD and Factur-X | In work |
+| abap-docx | Word documents: fill templates, create, read | Planned |
+| abap-label | Labels for label printers | Planned |
+| abap-chart | Charts as SVG | Planned |
+| [samples](https://github.com/abap-documents/samples) | Sample programs for all of them | In work |
+
+## What they have in common
+
+- **Plain ABAP.** One pull with abapGit, no dependency to install first.
+- **Every release.** ABAP Cloud and Standard ABAP from 7.50 on; a branch `702` for older
+  systems.
+- **Checked without an SAP system.** Every change is linted and its unit tests run in a
+  workflow; the files the libraries write are checked by the reference validators of their
+  formats.
+- **MIT licence.** What a library takes over from others is listed with its notice in
+  `LICENSES-THIRD-PARTY.txt`.
+
+## Contributing
+
+Issues and pull requests are welcome in the repository of each project. `AGENTS.md` there says
+how its code is built and tested.
