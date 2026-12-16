@@ -21,9 +21,6 @@ without a cloud service, without middleware.
 - **Plain ABAP.** One pull with abapGit, no dependency to install first.
 - **Every release.** ABAP Cloud and Standard ABAP from 7.50 on; a branch `702` for older
   systems.
-- **Checked without an SAP system.** Every change is linted and its unit tests run in a
-  workflow; the files the libraries write are checked by the reference validators of their
-  formats.
 - **MIT licence.** What a library takes over from others is listed with its notice in
   `LICENSES-THIRD-PARTY.txt`.
 
