@@ -5,6 +5,8 @@ Build Documents Purely in ABAP: PDF, Word, E-Invoices and Labels.
 Open-source libraries that write and read documents in plain ABAP - without a form server,
 without a cloud service, without middleware.
 
+**Documentation:** <https://abap-documents.github.io/docs/>
+
 ## Projects
 
 | Project | What it does | Status |
