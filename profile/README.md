@@ -11,7 +11,7 @@ without a cloud service, without middleware.
 
 | Project | What it does | Status |
 | --- | --- | --- |
-| [abap-pdf](https://github.com/abap-util/abap-pdf) | PDF forms, tables, barcodes, PDF/A, ZUGFeRD files, a start from an Adobe form | Available |
+| [abap-pdf](https://github.com/abap-documents/abap-pdf) | PDF forms, tables, barcodes, PDF/A, ZUGFeRD files, a start from an Adobe form | Available |
 | [abap-einvoice](https://github.com/abap-documents/abap-einvoice) | Create, read and validate e-invoices: XRechnung, ZUGFeRD and Factur-X | In work |
 | [abap-docx](https://github.com/abap-documents/abap-docx) | Word documents: fill templates, create, read | In work |
 | [abap-label](https://github.com/abap-documents/abap-label) | Labels for label printers, with a preview as SVG | In work |
