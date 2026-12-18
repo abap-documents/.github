@@ -9,20 +9,22 @@ without a cloud service, without middleware.
 
 ## Projects
 
-| Project | What it does | Status |
-| --- | --- | --- |
-| [abap-pdf](https://github.com/abap-documents/abap-pdf) | PDF forms, tables, barcodes, PDF/A, ZUGFeRD files, a start from an Adobe form | Available |
-| [abap-einvoice](https://github.com/abap-documents/abap-einvoice) | Create, read and validate e-invoices: XRechnung, ZUGFeRD and Factur-X | In work |
-| [abap-docx](https://github.com/abap-documents/abap-docx) | Word documents: fill templates, create, read | In work |
-| [abap-label](https://github.com/abap-documents/abap-label) | Labels for label printers, with a preview as SVG | In work |
-| [abap-chart](https://github.com/abap-documents/abap-chart) | Bar, line and pie charts as SVG, ready for a PDF | In work |
-| [samples](https://github.com/abap-documents/samples) | Sample programs for all of them | In work |
+| Project | What it does | Status | Docs |
+| --- | --- | --- | --- |
+| [abap-pdf](https://github.com/abap-documents/abap-pdf) | PDF forms, tables, barcodes, PDF/A with a built-in font, ZUGFeRD files, a start from an Adobe form | Available | [Guide](https://abap-documents.github.io/docs/abap-pdf/) |
+| [abap-einvoice](https://github.com/abap-documents/abap-einvoice) | Create, read and validate e-invoices: XRechnung, ZUGFeRD and Factur-X | First version | [Guide](https://abap-documents.github.io/docs/abap-einvoice/) |
+| [abap-docx](https://github.com/abap-documents/abap-docx) | Word documents: fill templates, create, read | First version | [Guide](https://abap-documents.github.io/docs/abap-docx/) |
+| [abap-label](https://github.com/abap-documents/abap-label) | Labels for label printers, with templates and a preview as SVG | First version | [Guide](https://abap-documents.github.io/docs/abap-label/) |
+| [abap-chart](https://github.com/abap-documents/abap-chart) | Bar, line, area, pie, donut and scatter charts as SVG, ready for a PDF | First version | [Guide](https://abap-documents.github.io/docs/abap-chart/) |
+| [samples](https://github.com/abap-documents/samples) | Nine sample programs that use the libraries | Available | [Overview](https://abap-documents.github.io/docs/samples/) |
 
 ## What they have in common
 
 - **Plain ABAP.** One pull with abapGit, no dependency to install first.
 - **Every release.** ABAP Cloud and Standard ABAP from 7.50 on; a branch `702` for older
   systems.
+- **One prefix.** Every class is named `zabapdoc_<type>_adoc_...`, for example
+  `zabapdoc_cl_adoc_pdf`.
 - **MIT licence.** What a library takes over from others is listed with its notice in
   `LICENSES-THIRD-PARTY.txt`.
 
