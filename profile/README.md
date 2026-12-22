@@ -7,6 +7,8 @@ without a cloud service, without middleware.
 
 **Documentation:** <https://abap-documents.github.io/docs/>
 
+[Open Document Studio](https://abap-documents.github.io/app-document-studio/) · [Choose an app](https://abap-documents.github.io/docs/get-started/apps)
+
 ## Projects
 
 | Project | What it does | Status | Docs |
@@ -17,9 +19,10 @@ without a cloud service, without middleware.
 | [abap-label](https://github.com/abap-documents/abap-label) | Labels for label printers, with templates and a preview as SVG | First version | [Guide](https://abap-documents.github.io/docs/abap-label/) |
 | [abap-chart](https://github.com/abap-documents/abap-chart) | Bar, line, area, pie, donut and scatter charts as SVG, ready for a PDF | First version | [Guide](https://abap-documents.github.io/docs/abap-chart/) |
 | [abap-html](https://github.com/abap-documents/abap-html) | HTML reports and email bodies | First version | [Guide](https://abap-documents.github.io/docs/abap-html/) |
+| [abap-textblocks](https://github.com/abap-documents/abap-textblocks) | Reusable paragraphs and placeholders | First version | [Guide](https://abap-documents.github.io/docs/abap-textblocks/) |
 | [samples](https://github.com/abap-documents/samples) | Nine sample programs that use the libraries | Available | [Overview](https://abap-documents.github.io/docs/samples/) |
 
-## What they have in common
+## What the libraries have in common
 
 - **Plain ABAP.** One pull with abapGit, no dependency to install first.
 - **ABAP versions.** ABAP Cloud and Standard ABAP from 7.50 on; a branch `702` for older
@@ -36,7 +39,19 @@ how its code is built and tested.
 
 ## Tools and templates
 
-- [PDF form editor](https://github.com/abap-documents/app-pdf-form-editor) · [Design forms in your browser](https://abap-documents.github.io/app-pdf-form-editor/?app_start=z2ui5_cl_pdf_editor)
+| Browser app | Task | Repository |
+| --- | --- | --- |
+| [Document Studio](https://abap-documents.github.io/app-document-studio/) | Open tools, star templates and compare German and English text. | [Install](https://github.com/abap-documents/app-document-studio) |
+| [PDF form editor](https://abap-documents.github.io/app-pdf-form-editor/) | Design PDF forms in the browser. | [Install](https://github.com/abap-documents/app-pdf-form-editor) |
+| [Word templates](https://abap-documents.github.io/app-docx-template-editor/) | Inspect fields, generate ABAP types and fill a delivery note. | [Install](https://github.com/abap-documents/app-docx-template-editor) |
+| [E-invoice viewer](https://abap-documents.github.io/app-einvoice-viewer/) | Extract XML and review validation findings. | [Install](https://github.com/abap-documents/app-einvoice-viewer) |
+| [Label editor](https://abap-documents.github.io/app-label-editor/) | Position text and barcodes and export ZPL. | [Install](https://github.com/abap-documents/app-label-editor) |
+| [Chart editor](https://abap-documents.github.io/app-chart-editor/) | Build charts and dated trends from CSV. | [Install](https://github.com/abap-documents/app-chart-editor) |
+| [Text blocks](https://abap-documents.github.io/app-textblock-editor/) | Reuse paragraphs in PDF, Word and HTML. | [Install](https://github.com/abap-documents/app-textblock-editor) |
+| [HTML editor](https://abap-documents.github.io/app-html-editor/) | Preview a report or email body and export its source. | [Install](https://github.com/abap-documents/app-html-editor) |
+
+Use sample data in the browser demos. Install each app with its listed dependencies.
+
 - [Playground](https://abap-documents.github.io/playground/) · Edit data and generate documents in your browser
 - [templates](https://github.com/abap-documents/templates) · Editable business documents
 
