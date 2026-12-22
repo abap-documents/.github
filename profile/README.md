@@ -32,3 +32,16 @@ without a cloud service, without middleware.
 
 Issues and pull requests are welcome in the repository of each project. `AGENTS.md` there says
 how its code is built and tested.
+
+## In development
+
+- [abap-html](https://github.com/abap-documents/abap-html) · HTML reports and email bodies
+- [playground](https://github.com/abap-documents/playground) · Browser previews and downloadable examples
+- [templates](https://github.com/abap-documents/templates) · Editable business documents
+
+## Excel workbooks
+
+To read and generate XLSX files, use [abap2xlsx](https://github.com/abap2xlsx/abap2xlsx).
+This independent project has its own release requirements and
+[abapGit installation guide](https://abap2xlsx.github.io/abap2xlsx/abapGit-installation).
+After installation, try the [Excel demos](https://github.com/abap2xlsx/demos).
