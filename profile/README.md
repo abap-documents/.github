@@ -67,3 +67,7 @@ After installation, try the [Excel demos](https://github.com/abap2xlsx/demos).
 [Business documents](https://github.com/abap-documents/abap-business-documents) · [SAP mapping](https://github.com/abap-documents/abap-sap-integration) · [Output queue](https://github.com/abap-documents/abap-output) · [Integration checks](https://github.com/abap-documents/integration-tests)
 
 [Roadmap](https://github.com/abap-documents/.github/blob/main/ROADMAP.md) · [Discussions](https://github.com/abap-documents/.github/discussions) · [Security](https://github.com/abap-documents/.github/blob/main/SECURITY.md)
+
+## Try a complete order
+
+[Start a project](https://abap-documents.github.io/app-document-studio/projects.html?template=quotation-ready) · [Browse 30 Word letters and PDF previews](https://github.com/abap-documents/templates/tree/v0.3.0/letters) · [Follow the German guide](https://abap-documents.github.io/docs/get-started/de.html) · [Track release evidence](https://github.com/abap-documents/.github/blob/main/ROADMAP.md)
