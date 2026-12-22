@@ -14,17 +14,20 @@ without a cloud service, without middleware.
 | Project | What it does | Status | Docs |
 | --- | --- | --- | --- |
 | [abap-pdf](https://github.com/abap-documents/abap-pdf) | PDF forms, tables, barcodes, PDF/A with a built-in font, ZUGFeRD files, a start from an Adobe form | Available | [Guide](https://abap-documents.github.io/docs/abap-pdf/) |
-| [abap-einvoice](https://github.com/abap-documents/abap-einvoice) | Create, read and validate e-invoices: XRechnung, ZUGFeRD and Factur-X | First version | [Guide](https://abap-documents.github.io/docs/abap-einvoice/) |
-| [abap-docx](https://github.com/abap-documents/abap-docx) | Word documents: fill templates, create, read | First version | [Guide](https://abap-documents.github.io/docs/abap-docx/) |
-| [abap-label](https://github.com/abap-documents/abap-label) | Labels for label printers, with templates and a preview as SVG | First version | [Guide](https://abap-documents.github.io/docs/abap-label/) |
-| [abap-chart](https://github.com/abap-documents/abap-chart) | Bar, line, area, pie, donut and scatter charts as SVG, ready for a PDF | First version | [Guide](https://abap-documents.github.io/docs/abap-chart/) |
-| [abap-html](https://github.com/abap-documents/abap-html) | HTML reports and email bodies | First version | [Guide](https://abap-documents.github.io/docs/abap-html/) |
-| [abap-textblocks](https://github.com/abap-documents/abap-textblocks) | Reusable paragraphs and placeholders | First version | [Guide](https://abap-documents.github.io/docs/abap-textblocks/) |
+| [abap-einvoice](https://github.com/abap-documents/abap-einvoice) | Create, read and validate e-invoices: XRechnung, ZUGFeRD and Factur-X | Available | [Guide](https://abap-documents.github.io/docs/abap-einvoice/) |
+| [abap-docx](https://github.com/abap-documents/abap-docx) | Word documents: fill templates, create, read | Available | [Guide](https://abap-documents.github.io/docs/abap-docx/) |
+| [abap-label](https://github.com/abap-documents/abap-label) | Labels for label printers, with templates and a preview as SVG | Available | [Guide](https://abap-documents.github.io/docs/abap-label/) |
+| [abap-chart](https://github.com/abap-documents/abap-chart) | Bar, line, area, pie, donut and scatter charts as SVG, ready for a PDF | Available | [Guide](https://abap-documents.github.io/docs/abap-chart/) |
+| [abap-html](https://github.com/abap-documents/abap-html) | HTML reports and email bodies | Available | [Guide](https://abap-documents.github.io/docs/abap-html/) |
+| [abap-textblocks](https://github.com/abap-documents/abap-textblocks) | Reusable paragraphs and placeholders | Available | [Guide](https://abap-documents.github.io/docs/abap-textblocks/) |
+| [abap-branding](https://github.com/abap-documents/abap-branding) | Shared corporate design, colors, fonts, logos and reusable document styles for ABAP. | Available | [Guide](https://abap-documents.github.io/docs/abap-branding/) |
+| [abap-templates](https://github.com/abap-documents/abap-templates) | Versioned document template management, data binding and template resolution for ABAP. | Available | [Guide](https://abap-documents.github.io/docs/abap-templates/) |
+| [abap-document-checks](https://github.com/abap-documents/abap-document-checks) | Cross-format document validation, business rules and consistency checks for ABAP. | Available | [Guide](https://abap-documents.github.io/docs/abap-document-checks/) |
 | [samples](https://github.com/abap-documents/samples) | Nine sample programs that use the libraries | Available | [Overview](https://abap-documents.github.io/docs/samples/) |
 
 ## What the libraries have in common
 
-- **Plain ABAP.** One pull with abapGit, no dependency to install first.
+- **Plain ABAP.** Use the [package selector](https://abap-documents.github.io/#install) for the installation order.
 - **ABAP versions.** ABAP Cloud and Standard ABAP from 7.50 on; a branch `702` for older
   systems.
 - **One prefix.** Every class is named `zabapdoc_<type>_adoc_...`, for example
@@ -41,7 +44,8 @@ how its code is built and tested.
 
 | Browser app | Task | Repository |
 | --- | --- | --- |
-| [Document Studio](https://abap-documents.github.io/app-document-studio/) | Open tools, star templates and compare German and English text. | [Install](https://github.com/abap-documents/app-document-studio) |
+| [Brand studio](https://abap-documents.github.io/app-branding-editor/) | Design, preview and export company styles. | [Source](https://github.com/abap-documents/app-branding-editor) |
+| [Document Studio](https://abap-documents.github.io/app-document-studio/) | Manage orders, compare revisions and export checked document packages. | [Install](https://github.com/abap-documents/app-document-studio) |
 | [PDF form editor](https://abap-documents.github.io/app-pdf-form-editor/) | Design PDF forms in the browser. | [Install](https://github.com/abap-documents/app-pdf-form-editor) |
 | [Word templates](https://abap-documents.github.io/app-docx-template-editor/) | Inspect fields, generate ABAP types and fill a delivery note. | [Install](https://github.com/abap-documents/app-docx-template-editor) |
 | [E-invoice viewer](https://abap-documents.github.io/app-einvoice-viewer/) | Extract XML and review validation findings. | [Install](https://github.com/abap-documents/app-einvoice-viewer) |
@@ -71,3 +75,5 @@ After installation, try the [Excel demos](https://github.com/abap2xlsx/demos).
 ## Try a complete order
 
 [Start a project](https://abap-documents.github.io/app-document-studio/projects.html?template=quotation-ready) · [Browse 30 Word letters and PDF previews](https://github.com/abap-documents/templates/tree/v0.3.0/letters) · [Follow the German guide](https://abap-documents.github.io/docs/get-started/de.html) · [Track release evidence](https://github.com/abap-documents/.github/blob/main/ROADMAP.md)
+
+[Explore the 25 German business packs](https://abap-documents.github.io/#collection) · [Try the team and delivery examples](https://abap-documents.github.io/docs/get-started/business.html)
