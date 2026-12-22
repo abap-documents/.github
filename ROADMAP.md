@@ -26,3 +26,18 @@ A patch preserves public signatures. During 0.x, announce incompatible changes i
 | Stability | [Versioned source and upgrade guide](https://abap-documents.github.io/docs/get-started/business.html) and synthetic regression tests. | Record system evidence and review API stability per package before 1.0. |
 
 Use synthetic data in public examples. Publish only anonymized compatibility results. A passing transpiler run leaves SAP compatibility unverified.
+
+## Platform update
+
+| Phase | Published implementation | Scope |
+| --- | --- | --- |
+| 1 · Revisions | Field and line comparison, editor snapshot search, selective restore | The order editor keeps a bounded local undo history. |
+| 2 · Business model | Ten document kinds, pricing adjustments, currency, units and fractional quantities | Commercial summaries share a layout. Tax and payment rules remain application responsibilities. |
+| 3 · Design | Five profiles, visual editor, template selection by date, language and company | Plain-text binding uses supplied catalogs. Each host controls persistence. |
+| 4 · Validation | Normalized checks, independent UI and ABAP totals, invoice XML readback | Technical evidence does not establish legal conformance. |
+| 5 · Studio | Project ZIP, data import, previews, sample ABAP, offline package | Browser order entry supports up to 30 positions. Separate editors and private team service require their own installations. |
+| 6 · Content | [25 German packs](https://github.com/abap-documents/templates/tree/main/packs) across eight departments | Use fictional data. The templates illustrate content and layout. |
+| 7 · Quality | API snapshots, document checks and benchmark matrix | Render up to 100 lines and test calculation up to 10,000. Review visual differences manually. |
+| 8 · Distribution | Versioned packages, updated reference, gallery and downloads | Verify source tags and consult the release manifest before upgrading. |
+
+Further work includes enterprise-specific policies, broader accessibility review, synchronized editing of original uploaded files, and release evidence from actual systems and devices.
