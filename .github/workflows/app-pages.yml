@@ -23,7 +23,7 @@ jobs:
       - name: Transpile the framework and the addon, bundle the site
         run: npm run build
       - name: Install Chromium
-        run: npx playwright install --with-deps chromium
+        run: npx playwright install --only-shell chromium
       # A blank page is what every failure of this build looks like, and only
       # a browser sees it - so nothing is published that did not boot here.
       - name: Smoke test the site in a browser
