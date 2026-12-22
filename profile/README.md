@@ -61,3 +61,9 @@ To read and generate XLSX files, use [abap2xlsx](https://github.com/abap2xlsx/ab
 This independent project has its own release requirements and
 [abapGit installation guide](https://abap2xlsx.github.io/abap2xlsx/abapGit-installation).
 After installation, try the [Excel demos](https://github.com/abap2xlsx/demos).
+
+## From order to delivery
+
+[Business documents](https://github.com/abap-documents/abap-business-documents) · [SAP mapping](https://github.com/abap-documents/abap-sap-integration) · [Output queue](https://github.com/abap-documents/abap-output) · [Integration checks](https://github.com/abap-documents/integration-tests)
+
+[Roadmap](https://github.com/abap-documents/.github/blob/main/ROADMAP.md) · [Discussions](https://github.com/abap-documents/.github/discussions) · [Security](https://github.com/abap-documents/.github/blob/main/SECURITY.md)
