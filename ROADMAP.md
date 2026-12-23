@@ -11,7 +11,7 @@
 
 ## Maintenance
 
-A patch preserves public signatures. During 0.x, announce incompatible changes in a minor release and publish a migration path. Mark obsolete APIs for at least one minor cycle before removal unless immediate corrective action is required. Tag downports from the same source. Keep application-specific adapters separate from format libraries.
+A patch preserves public signatures. During 0.x, announce incompatible changes in a minor release and publish a migration path. Mark obsolete APIs for at least two minor releases before removal unless immediate corrective action is required. Tag downports from the same source. Keep application-specific adapters separate from format libraries.
 
 ## Release evidence and remaining work
 
@@ -57,7 +57,7 @@ Further work includes enterprise-specific policies, broader accessibility review
 
 ## 2027.2 preview
 
-- Use the six editors online or with the OpenUI5 offline package. Choose Preview, then Return with rendered file. Generate and save the project ZIP before leaving the page. Attachments are local to the current page and require separate review.
+- Use the six editors online or with the OpenUI5 offline package. Choose Preview, then Return with rendered file. Generate and save the project ZIP before leaving the page. Starting with Studio 0.7, saved local revisions can also keep attachments. Review them separately.
 - Use matching fixed-layout proofs for visual consistency. The PDF, Word and HTML proofs contain page images. Use the accompanying semantic documents for search, editable content and accessible alternatives.
 - Reconcile quantities, volume breaks, receipts and credits. A shared transactional order ledger and jurisdiction-specific billing policy remain host responsibilities.
 - Check external documents using docdiff.py with text comparison, field profiles or optional OCR. Missing fields are differences. Review scanned text and unsupported layouts manually.
@@ -77,3 +77,36 @@ Further work includes enterprise-specific policies, broader accessibility review
 | Compatibility | Review contracts.py and PLATFORM.md | Preview releases and migration notes |
 
 Before 1.0, verify the pinned system combination, target permissions, physical output and real delivery recovery. Keep existing APIs during a deprecation window of at least two minor releases, document replacements in the changelog and test the old and new calls before removal. Review release-specific exceptions before upgrading.
+
+## 2027.4 preview
+
+| Work | Published scope | Remaining boundary |
+| --- | --- | --- |
+| Language | English defaults, regenerated packs, Noto fallback in native summaries | Bidirectional shaping, full translations and other PDF engines |
+| Document flow | Local stream, partial and collective allocations, credits, receipts and advances | Concurrency across devices, tax postings and automatic synchronization |
+| Studio | Saved projects, favorites, company profiles, ZIP migration and designer return | Authenticated collaboration and shared storage |
+| Design | One PDF editor with fixed and dynamic modes | Fixed form conversion, dynamic barcodes and exact cross-format pagination |
+| Review | International number parsing, field profiles and PDF overlay | OCR confidence, semantic matching across different structures |
+| Archive and output | Versioned local review, cancellation, retry and simulated receipts | Host identity, compliance and provider acknowledgments |
+| Regression | Regional rendering baselines, performance limits and browser journeys | Assistive technology, device and unusual font coverage |
+| Distribution | Version matrix, source SDK, offline tools and migration tests | Real installation evidence before 1.0 |
+
+### Application dependencies
+
+```mermaid
+flowchart TD
+ Studio[app-document-studio] --> Business[abap-business-documents]
+ Studio --> Flow[abap-document-flow]
+ Studio --> Designer[app-pdf-form-editor]
+ Designer --> Layout[abap-layout]
+ Designer --> PDF[abap-pdf]
+ Business --> PDF
+ Business --> Word[abap-docx]
+ Business --> HTML[abap-html]
+ Business --> Invoice[abap-einvoice]
+ Studio --> Archive[app-document-archive]
+ Archive --> Output[app-output-manager]
+ Studio --> Review[app-document-compare]
+```
+
+Arrows include browser handoffs. Use the [version matrix](https://github.com/abap-documents/integration-tests/blob/main/PLATFORM.md) for individual installation guidance. Protect public API declarations with snapshots and review changes against the last stable tag. Publish replacements before starting the two-minor-release deprecation window. Keep rollback copies of original JSON, ZIP, template and ledger data. Automation uses synthetic fixtures only.

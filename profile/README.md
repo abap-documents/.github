@@ -79,3 +79,9 @@ After installation, try the [Excel demos](https://github.com/abap2xlsx/demos).
 [Explore 25 business packs in English and German](https://abap-documents.github.io/#collection) · [Try the team and delivery examples](https://abap-documents.github.io/docs/get-started/business.html)
 
 [Compare files](https://abap-documents.github.io/app-document-compare/) · [Render native layouts](https://github.com/abap-documents/abap-layout) · [Archive approved packages](https://github.com/abap-documents/abap-document-archive)
+
+## Follow a document
+
+[Review open deliveries](https://abap-documents.github.io/app-document-studio/flow.html) · [Design a flowing layout](https://abap-documents.github.io/app-pdf-form-editor/dynamic.html) · [Approve a revision](https://abap-documents.github.io/app-document-archive/) · [Simulate delivery](https://abap-documents.github.io/app-output-manager/)
+
+These browser tools use local storage. Use fictional data and export your files before clearing browser data. See the [combined release](https://github.com/abap-documents/integration-tests/releases/latest) for source versions, checks and download packages.
