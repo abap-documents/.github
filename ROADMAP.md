@@ -62,3 +62,18 @@ Further work includes enterprise-specific policies, broader accessibility review
 - Reconcile quantities, volume breaks, receipts and credits. A shared transactional order ledger and jurisdiction-specific billing policy remain host responsibilities.
 - Check external documents using docdiff.py with text comparison, field profiles or optional OCR. Missing fields are differences. Review scanned text and unsupported layouts manually.
 - Read the [German edition](https://abap-documents.github.io/docs/deutsch/inhalt.html) with the original linked above each article. Machine translations need editorial review.
+
+## 2027.3 preview
+
+| Area | How to verify | Scope |
+| --- | --- | --- |
+| Billing | Run Studio roundtrip.mjs | Sequential deliveries, frozen prices, separate references, final rounding |
+| Language | Run hosted.mjs and documentation snapshot checks | English first, optional German reading edition |
+| Projects | Open a ZIP, change a file and retry | Local attachments and revision history, one project per ZIP |
+| Layout | Run abap-layout/test.mjs | Native PDF text, Word tables, HTML, Western fonts |
+| Review | Open Document Compare | Local profiles, PDF pages and printable changes |
+| Archive | Run test_archive.py | SQLite simulation with retention and reissue |
+| Regression | Run integration-tests | Synthetic documents and browser flows |
+| Compatibility | Review contracts.py and PLATFORM.md | Preview releases and migration notes |
+
+Before 1.0, verify the pinned system combination, target permissions, physical output and real delivery recovery. Keep existing APIs during a deprecation window of at least two minor releases, document replacements in the changelog and test the old and new calls before removal. Review release-specific exceptions before upgrading.
