@@ -41,3 +41,16 @@ Use synthetic data in public examples. Publish only anonymized compatibility res
 | 8 · Distribution | Versioned packages, updated reference, gallery and downloads | Verify source tags and consult the release manifest before upgrading. |
 
 Further work includes enterprise-specific policies, broader accessibility review, synchronized editing of original uploaded files, and release evidence from actual systems and devices.
+
+## Process preview
+
+| Area | How to check it | Boundary |
+| --- | --- | --- |
+| Studio integration | Start a quotation, choose a saved editor appendix and open the filled Word letter. | A text appendix does not reproduce an editor's full layout. |
+| Successors | Continue an order with a partial shipment and create an invoice. | The host owns stock, cumulative quantities, pricing and settlement. |
+| Design | Compare both print forms in the ZIP with a custom profile. | Word and PDF share selected fields. Font and logo fidelity varies. |
+| Verification | Check extracted copies and compare generated summaries with invoice XML. | Byte comparison needs the current generation. Summary checks expect the included layouts. |
+| Review | Submit and approve an exact revision in a private installation. | The ZIP is unsigned. Delivery authorization belongs to the host. |
+| Forms | Run the template tests for ten bilingual forms and 25-line samples. | Review page wrapping, dates and terms manually. |
+| Regression | Check 1,000 rendered lines and 10,000 calculated lines. | Page baselines measure coarse visual differences. |
+| Installation | Use the [platform release matrix](https://github.com/abap-documents/integration-tests/blob/main/PLATFORM.md). | The combined set remains a preview. SAP and physical delivery are unverified. |
