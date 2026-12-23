@@ -54,3 +54,11 @@ Further work includes enterprise-specific policies, broader accessibility review
 | Forms | Run the template tests for ten bilingual forms and 25-line samples. | Review page wrapping, dates and terms manually. |
 | Regression | Check 1,000 rendered lines and 10,000 calculated lines. | Page baselines measure coarse visual differences. |
 | Installation | Use the [platform release matrix](https://github.com/abap-documents/integration-tests/blob/main/PLATFORM.md). | The combined set remains a preview. SAP and physical delivery are unverified. |
+
+## 2027.2 preview
+
+- Use the six editors online or with the OpenUI5 offline package. Choose Preview, then Return with rendered file. Generate and save the project ZIP before leaving the page. Attachments are local to the current page and require separate review.
+- Use matching fixed-layout proofs for visual consistency. The PDF, Word and HTML proofs contain page images. Use the accompanying semantic documents for search, editable content and accessible alternatives.
+- Reconcile quantities, volume breaks, receipts and credits. A shared transactional order ledger and jurisdiction-specific billing policy remain host responsibilities.
+- Check external documents using docdiff.py with text comparison, field profiles or optional OCR. Missing fields are differences. Review scanned text and unsupported layouts manually.
+- Read the [German edition](https://abap-documents.github.io/docs/deutsch/inhalt.html) with the original linked above each article. Machine translations need editorial review.
