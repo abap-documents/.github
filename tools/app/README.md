@@ -35,3 +35,5 @@ module.exports = require("@abap-documents/tools/tools/app/webpack.cjs")(__dirnam
   "serve": "adoc-app-serve"
 }
 ```
+
+`web/web.mjs` and the shims are adapted from app-pdf-form-editor and the browser demo of abap2UI5; `web/LICENSE` is their notice.
