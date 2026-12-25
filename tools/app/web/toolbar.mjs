@@ -26,7 +26,7 @@ export function mountTools() {
    translate();
  }));
  const nav=document.createElement('nav');
- for(const [name,path] of [['Studio','app-document-studio/projects.html'],['Brand','app-branding-editor/'],['PDF','app-pdf-form-editor/'],['Word','app-docx-template-editor/'],['HTML','app-html-editor/'],['Text','app-textblock-editor/'],['Chart','app-chart-editor/'],['Label','app-label-editor/'],['Invoice','app-einvoice-viewer/']]){
+ for(const [name,path] of [['Studio','app-document-studio/projects.html'],['Brand','app-branding-editor/'],['PDF','app-pdf-form-editor/'],['Word','app-docx-template-editor/'],['HTML','app-textblock-editor/?frame=1'],['Text','app-textblock-editor/'],['Chart','app-chart-editor/'],['Label','app-label-editor/'],['Invoice','app-einvoice-viewer/']]){
   const a=document.createElement('a');a.textContent=name;a.href='/'+path;a.target='_blank';a.rel='noopener';a.style.cssText='color:white;display:inline-block;margin-right:10px';nav.append(a);
  }
  function translate(){
