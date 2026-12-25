@@ -7,6 +7,19 @@ const pins = JSON.parse(fs.readFileSync(".github/upstream.json", "utf8"));
 const run = (cmd, args, cwd = ".") => execFileSync(cmd, args, {cwd, stdio: "inherit"});
 const unit = process.argv.includes("--unit");
 const web = process.argv.includes("--web");
+// Both package.json files install this package; with two commits the checks would
+// run one version of the scripts and the page be built by another.
+if (fs.existsSync("web/package.json")) {
+  const tools = file => {
+    const pkg = JSON.parse(fs.readFileSync(file, "utf8"));
+    return {...pkg.dependencies, ...pkg.devDependencies}["@abap-documents/tools"];
+  };
+  const root = tools("package.json"), page = tools("web/package.json");
+  if (root !== page) {
+    console.error(`package.json and web/package.json name @abap-documents/tools differently:\n  ${root}\n  ${page}`);
+    process.exit(1);
+  }
+}
 const classes = ".deps/classes";
 if (unit || web) {
   fs.rmSync(classes, {recursive:true, force:true});
