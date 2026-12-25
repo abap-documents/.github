@@ -9,6 +9,9 @@
     "tools/"
   ],
   "bin": {
+    "adoc-app-compat": "tools/app/compat.mjs",
+    "adoc-app-deps": "tools/app/deps.mjs",
+    "adoc-app-serve": "tools/app/serve.mjs",
     "adoc-deps": "tools/lib/deps.mjs",
     "adoc-prepare": "tools/lib/prepare.mjs",
     "adoc-transpile": "tools/lib/transpile.mjs",
