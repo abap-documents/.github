@@ -72,9 +72,9 @@ After installation, try the [Excel demos](https://github.com/abap2xlsx/demos).
 
 ## Try a complete order
 
-[Start a project](https://abap-documents.github.io/app-document-studio/projects.html?template=quotation-ready) · [Browse 30 Word letters and PDF previews](https://github.com/abap-documents/templates/tree/v0.3.0/letters) · [Follow the German guide](https://abap-documents.github.io/docs/get-started/de.html) · [Track release evidence](https://github.com/abap-documents/.github/blob/main/ROADMAP.md)
+[Start a project](https://abap-documents.github.io/app-document-studio/projects.html?template=quotation-ready) · [Track release evidence](https://github.com/abap-documents/.github/blob/main/ROADMAP.md)
 
-[Explore 25 business packs in English and German](https://abap-documents.github.io/#collection) · [Try the team and delivery examples](https://abap-documents.github.io/docs/get-started/business.html)
+[Explore 25 business packs](https://abap-documents.github.io/#collection) · [Try the team and delivery examples](https://abap-documents.github.io/docs/get-started/business.html)
 
 [Compare files](https://abap-documents.github.io/app-document-compare/) · [Render native layouts](https://github.com/abap-documents/abap-layout) · [Archive approved packages](https://abap-documents.github.io/docs/abap-document-archive/)
 

@@ -36,7 +36,7 @@ Use synthetic data in public examples. Publish only anonymized compatibility res
 | 3 · Design | Five profiles, visual editor, template selection by date, language and company | Plain-text binding uses supplied catalogs. Each host controls persistence. |
 | 4 · Validation | Normalized checks, independent UI and ABAP totals, invoice XML readback | Technical evidence does not establish legal conformance. |
 | 5 · Studio | Project ZIP, data import, previews, sample ABAP, offline package | Browser order entry supports up to 30 positions. Separate editors and private team service require their own installations. |
-| 6 · Content | [25 German packs](https://github.com/abap-documents/templates/tree/main/packs) across eight departments | Use fictional data. The templates illustrate content and layout. |
+| 6 · Content | [25 packs](https://abap-documents.github.io/#collection) across eight departments | Use fictional data. The templates illustrate content and layout. |
 | 7 · Quality | API snapshots, document checks and benchmark matrix | Render up to 100 lines and test calculation up to 10,000. Review visual differences manually. |
 | 8 · Distribution | Versioned packages, updated reference, gallery and downloads | Verify source tags and consult the release manifest before upgrading. |
 
@@ -61,14 +61,12 @@ Further work includes enterprise-specific policies, broader accessibility review
 - Use matching fixed-layout proofs for visual consistency. The PDF, Word and HTML proofs contain page images. Use the accompanying semantic documents for search, editable content and accessible alternatives.
 - Reconcile quantities, volume breaks, receipts and credits. A shared transactional order ledger and jurisdiction-specific billing policy remain host responsibilities.
 - Check external documents using docdiff.py with text comparison, field profiles or optional OCR. Missing fields are differences. Review scanned text and unsupported layouts manually.
-- Read the [German edition](https://abap-documents.github.io/docs/deutsch/inhalt.html) with the original linked above each article. Machine translations need editorial review.
 
 ## 2027.3 preview
 
 | Area | How to verify | Scope |
 | --- | --- | --- |
 | Billing | Run Studio roundtrip.mjs | Sequential deliveries, frozen prices, separate references, final rounding |
-| Language | Run hosted.mjs and documentation snapshot checks | English first, optional German reading edition |
 | Projects | Open a ZIP, change a file and retry | Local attachments and revision history, one project per ZIP |
 | Layout | Run abap-layout/test.mjs | Native PDF text, Word tables, HTML, Western fonts |
 | Review | Open Document Compare | Local profiles, PDF pages and printable changes |
