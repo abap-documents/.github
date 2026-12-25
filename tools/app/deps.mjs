@@ -52,6 +52,9 @@ if (unit) {
     run("npm", ["run","downport"],home);
     run("npm", ["run","auto_transpile"],home);
   }
+  // A page build (--web) leaves a copy of src and of the classes in the checkout. The
+  // runner would read it as well, and run the tests of src as they were at that build.
+  fs.rmSync(home+"/node/downport/addon", {recursive:true, force:true});
   run("npx", ["--yes","-p","@abap2ui5/mcp-server@1.6.1","abap2ui5-unit","src",classes,"--home",home]);
 }
 

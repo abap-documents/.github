@@ -37,3 +37,24 @@ test("equal pins pass, and so does an app without a page", () => {
   assert.equal(app(pin("a".repeat(40)), pin("a".repeat(40))).status, 0);
   assert.equal(app(pin("a".repeat(40))).status, 0);
 });
+
+test("the unit tests do not run the copy of src a page build left behind", () => {
+  // adoc-app-deps --web copies src into the framework checkout to transpile it for
+  // the page. The unit test runner reads that folder as well.
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "adoc-app-"));
+  const home = dir + "/.deps/abap2UI5/node";
+  fs.mkdirSync(dir + "/.github");
+  fs.writeFileSync(dir + "/.github/upstream.json", "{}");
+  fs.writeFileSync(dir + "/package.json", "{}");
+  fs.mkdirSync(home + "/output", {recursive: true});
+  fs.writeFileSync(home + "/output/init.mjs", "");
+  fs.mkdirSync(home + "/downport/addon", {recursive: true});
+  fs.writeFileSync(home + "/downport/addon/zcl_app.clas.testclasses.abap", "* as it was at the last page build");
+  // stands in for the runner: fails when the copy is still there
+  fs.mkdirSync(dir + "/bin");
+  fs.writeFileSync(dir + "/bin/npx", "#!/bin/sh\n[ ! -e .deps/abap2UI5/node/downport/addon ]\n", {mode: 0o755});
+  const result = spawnSync(process.execPath, [deps, "--unit"],
+    {cwd: dir, encoding: "utf8", env: {...process.env, PATH: dir + "/bin" + path.delimiter + process.env.PATH}});
+  fs.rmSync(dir, {recursive: true});
+  assert.equal(result.status, 0, result.stderr);
+});
