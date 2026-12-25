@@ -96,7 +96,6 @@ Before 1.0, verify the pinned system combination, target permissions, physical o
 ```mermaid
 flowchart TD
  Studio[app-document-studio] --> Business[abap-business-documents]
- Studio --> Flow[abap-document-flow]
  Studio --> Designer[app-pdf-form-editor]
  Designer --> Layout[abap-layout]
  Designer --> PDF[abap-pdf]
@@ -105,7 +104,6 @@ flowchart TD
  Business --> HTML[abap-html]
  Business --> Invoice[abap-einvoice]
  Studio --> Archive[app-document-archive]
- Archive --> Output[app-output-manager]
  Studio --> Review[app-document-compare]
 ```
 
