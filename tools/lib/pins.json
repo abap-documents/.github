@@ -1,0 +1,10 @@
+{
+  "core": {
+    "url": "https://github.com/open-abap/open-abap-core",
+    "commit": "b76f0dd483b250152f13ee047311e08a1d290a7a"
+  },
+  "sap": {
+    "url": "https://github.com/abapedia/steampunk-2305-api-intersect-702",
+    "commit": "cf8ca6123601e503d6aa040e6f4dfe2d374904d6"
+  }
+}
