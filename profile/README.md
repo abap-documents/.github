@@ -19,10 +19,8 @@ without a cloud service, without middleware.
 | [abap-label](https://github.com/abap-documents/abap-label) | Labels for label printers, with templates and a preview as SVG | Available | [Guide](https://abap-documents.github.io/docs/abap-label/) |
 | [abap-chart](https://github.com/abap-documents/abap-chart) | Bar, line, area, pie, donut and scatter charts as SVG, ready for a PDF | Available | [Guide](https://abap-documents.github.io/docs/abap-chart/) |
 | [abap-html](https://github.com/abap-documents/abap-html) | HTML reports and email bodies | Available | [Guide](https://abap-documents.github.io/docs/abap-html/) |
-| [abap-textblocks](https://github.com/abap-documents/abap-textblocks) | Reusable paragraphs and placeholders | Available | [Guide](https://abap-documents.github.io/docs/abap-textblocks/) |
-| [abap-branding](https://github.com/abap-documents/abap-branding) | Shared corporate design, colors, fonts, logos and reusable document styles for ABAP. | Available | [Guide](https://abap-documents.github.io/docs/abap-branding/) |
-| [abap-templates](https://github.com/abap-documents/abap-templates) | Versioned document template management, data binding and template resolution for ABAP. | Available | [Guide](https://abap-documents.github.io/docs/abap-templates/) |
-| [abap-document-checks](https://github.com/abap-documents/abap-document-checks) | Cross-format document validation, business rules and consistency checks for ABAP. | Available | [Guide](https://abap-documents.github.io/docs/abap-document-checks/) |
+| [abap-textblocks](https://github.com/abap-documents/abap-textblocks) | Reusable paragraphs and placeholders, selection of approved document templates | Available | [Guide](https://abap-documents.github.io/docs/abap-textblocks/) |
+| [abap-business-documents](https://github.com/abap-documents/abap-business-documents) | Order documents from one invoice structure, with brand profiles, cross-format checks, allocation balances and a layout block check | Available | [Guide](https://abap-documents.github.io/docs/abap-business-documents/) |
 | [samples](https://github.com/abap-documents/samples) | Nine sample programs that use the libraries | Available | [Overview](https://abap-documents.github.io/docs/samples/) |
 
 ## What the libraries have in common
@@ -78,10 +76,10 @@ After installation, try the [Excel demos](https://github.com/abap2xlsx/demos).
 
 [Explore 25 business packs in English and German](https://abap-documents.github.io/#collection) · [Try the team and delivery examples](https://abap-documents.github.io/docs/get-started/business.html)
 
-[Compare files](https://abap-documents.github.io/app-document-compare/) · [Render native layouts](https://github.com/abap-documents/abap-layout) · [Archive approved packages](https://github.com/abap-documents/abap-document-archive)
+[Compare files](https://abap-documents.github.io/app-document-compare/) · [Render native layouts](https://github.com/abap-documents/abap-layout) · [Archive approved packages](https://abap-documents.github.io/docs/abap-document-archive/)
 
 ## Follow a document
 
-[Review open deliveries](https://abap-documents.github.io/app-document-studio/flow.html) · [Design a flowing layout](https://abap-documents.github.io/app-pdf-form-editor/dynamic.html) · [Approve a revision](https://abap-documents.github.io/app-document-archive/) · [Simulate delivery](https://abap-documents.github.io/app-output-manager/)
+[Review open deliveries](https://abap-documents.github.io/app-document-studio/flow.html) · [Design a flowing layout](https://abap-documents.github.io/app-pdf-form-editor/dynamic.html) · [Approve a revision](https://abap-documents.github.io/app-document-archive/) · [Simulate delivery](https://abap-documents.github.io/app-document-archive/output-manager/)
 
 These browser tools use local storage. Use fictional data and export your files before clearing browser data. See the [combined release](https://github.com/abap-documents/integration-tests/releases/latest) for source versions, checks and download packages.
