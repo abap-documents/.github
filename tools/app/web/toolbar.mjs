@@ -19,22 +19,15 @@ export function mountTools() {
    update();
  }
  const update=()=>{buttons[0].disabled=!undo.length;buttons[1].disabled=!redo.length};
- let de=false;
- try{de=sessionStorage.getItem('adoc.menu.de')==='1'}catch{}
- buttons.push(button(()=>move(undo,redo)),button(()=>move(redo,undo)),button(()=>{
-   de=!de;try{sessionStorage.setItem('adoc.menu.de',de?'1':'0')}catch{}
-   translate();
- }));
+ buttons.push(button(()=>move(undo,redo)),button(()=>move(redo,undo)));
  const nav=document.createElement('nav');
  for(const [name,path] of [['Studio','app-document-studio/projects.html'],['Brand','app-branding-editor/'],['PDF','app-pdf-form-editor/'],['Word','app-docx-template-editor/'],['HTML','app-textblock-editor/?frame=1'],['Text','app-textblock-editor/'],['Chart','app-chart-editor/'],['Label','app-label-editor/'],['Invoice','app-einvoice-viewer/']]){
   const a=document.createElement('a');a.textContent=name;a.href='/'+path;a.target='_blank';a.rel='noopener';a.style.cssText='color:white;display:inline-block;margin-right:10px';nav.append(a);
  }
- function translate(){
-  summary.textContent=de?'Werkzeuge · Alt+M':'Tools · Alt+M';
-  buttons[0].textContent=de?'Rückgängig':'Undo';buttons[1].textContent=de?'Wiederholen':'Redo';buttons[2].textContent=de?'English':'Deutsch';
-  hint.textContent=de?'Textfelder · Alt+Z / Alt+Y. Vor der Rückgabe Vorschau ausführen.':'Text fields · Alt+Z / Alt+Y. Use Preview before returning.';
- }
- panel.append(bar,hint,nav);translate();update();
+ summary.textContent='Tools · Alt+M';
+ buttons[0].textContent='Undo';buttons[1].textContent='Redo';
+ hint.textContent='Text fields · Alt+Z / Alt+Y. Use Preview before returning.';
+ panel.append(bar,hint,nav);update();
  document.documentElement.append(panel);
  const old=new WeakMap();
  document.addEventListener('beforeinput',e=>{
