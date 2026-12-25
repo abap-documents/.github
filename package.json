@@ -8,5 +8,10 @@
   "files": [
     "tools/"
   ],
-  "bin": {}
+  "bin": {
+    "adoc-deps": "tools/lib/deps.mjs",
+    "adoc-prepare": "tools/lib/prepare.mjs",
+    "adoc-transpile": "tools/lib/transpile.mjs",
+    "adoc-vendor-context": "tools/lib/vendor-context.mjs"
+  }
 }
