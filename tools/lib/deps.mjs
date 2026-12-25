@@ -113,7 +113,9 @@ for (const file of files) {
   }
   const line = text.slice(text.lastIndexOf('\n', array.start) + 1, array.start);
   const indent = /^\s*/.exec(line)[0];
-  const unit = /^\s*/.exec(text.split('\n').find((l) => /^\s+\S/.test(l)) ?? '  ')[0];
+  // one level: what the first entry of the array has more than the line of its key
+  const first = /\n([ \t]*)\S/.exec(text.slice(array.start, array.end));
+  const unit = first && first[1].length > indent.length ? first[1].slice(indent.length) : '  ';
   const body = JSON.stringify(list, null, unit).split('\n').map((l, i) => (i ? indent + l : l)).join('\n');
   fs.writeFileSync(file, text.slice(0, array.start) + body + text.slice(array.end));
   console.log(`adoc-deps: ${file} written`);
