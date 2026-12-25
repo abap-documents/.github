@@ -1,0 +1,12 @@
+{
+  "name": "@abap-documents/tools",
+  "version": "0.1.0",
+  "description": "Build and test scripts the repositories of abap-documents share",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "files": [
+    "tools/"
+  ],
+  "bin": {}
+}
