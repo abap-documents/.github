@@ -45,7 +45,8 @@ export function mountTools() {
  },true);
  document.addEventListener('keydown',e=>{
   if(!e.altKey||e.ctrlKey||e.metaKey||e.isComposing)return;
-  const k=e.key.toLowerCase();
+  // On a Mac the Option key changes the character: Option+M, Z and Y arrive as µ, Ω and ¥.
+  const k={'µ':'m','Ω':'z','¥':'y'}[e.key]||e.key.toLowerCase();
   if(!['m','z','y'].includes(k))return;
   e.preventDefault();
   if(k==='m')panel.open=!panel.open;else buttons[k==='z'?0:1].click();

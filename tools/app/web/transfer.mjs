@@ -6,7 +6,6 @@ const RENDERED = {
   z2ui5_cl_chart_editor: ["mv_svg", "chart.svg"],
   z2ui5_cl_docx_editor: ["document", "document.docx"],
   z2ui5_cl_einv_viewer: ["raw", "invoice.xml"],
-  z2ui5_cl_html_editor: ["mv_html", "message.html"],
   z2ui5_cl_label_editor: ["mv_zpl", "label.zpl"],
   z2ui5_cl_text_editor: ["mv_html", "text.html"],
 };
@@ -28,7 +27,7 @@ export function receive(app) {
   proto.example = async function(...args) {
     await example.apply(this,args);
     proto.example = example;
-    if(app==="z2ui5_cl_html_editor" || app==="z2ui5_cl_text_editor"){
+    if(app==="z2ui5_cl_text_editor"){
       this.mv_name.set(str(input.title)); this.mv_language.set(str(input.lang)||"EN");
       this.mv_source.set(str(input.source));this.mv_values.set(str(input.values));
     } else if(app==="z2ui5_cl_chart_editor"){
