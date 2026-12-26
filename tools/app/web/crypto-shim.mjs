@@ -28,7 +28,7 @@ const ALGORITHMS = {md5, sha1, sha256, sha384, sha512};
 export function createHash(algorithm) {
   const hash = ALGORITHMS[String(algorithm).toLowerCase().replace("-", "")];
   if (!hash) {
-    throw new Error(`crypto.createHash("${algorithm}") is not available in the browser build (app/crypto-shim.mjs knows ${Object.keys(ALGORITHMS).join(", ")})`);
+    throw new Error(`crypto.createHash("${algorithm}") is not available in the browser build (tools/app/web/crypto-shim.mjs knows ${Object.keys(ALGORITHMS).join(", ")})`);
   }
   const state = hash.create();
   const api = {

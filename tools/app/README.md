@@ -5,7 +5,7 @@ The scripts and browser modules of the document apps (abap2UI5 apps with a stati
 | Command | File | What it does |
 | --- | --- | --- |
 | `adoc-app-deps` | `deps.mjs` | Stops when `package.json` and `web/package.json` name this package differently, then checks out the commits of `.github/upstream.json` under `.deps/`. `--unit` builds the framework and runs the unit tests of `src/`, `--web` transpiles the framework with the classes of the app for the page. Run at the root of the app |
-| `adoc-app-compat` | `compat.mjs` | Checks `src/` against ABAP Cloud and, rewritten, against ABAP 7.02 with the pins of `.github/702.json`; `--publish` writes the 7.02 source to `src/`. Run at the root, after `adoc-app-deps` |
+| `adoc-app-compat` | `compat.mjs` | Checks `src/` against ABAP Cloud and, rewritten, against ABAP 7.02 with the pins of `.github/702.json`; `--publish` writes the 7.02 source to `src/`. Of the rules in `abaplint.jsonc` it applies those that decide whether the source compiles; the style rules belong to the `check` of the app. Run at the root, after `adoc-app-deps` |
 | `adoc-app-serve` | `serve.mjs` | Serves `web/build` below the name of the app, as GitHub Pages does. Run in `web/`; the smoke test imports `serve( )` from it |
 
 `webpack.cjs` is the webpack configuration of the page. An app calls it with its folder and what differs:
@@ -38,4 +38,4 @@ module.exports = require("@abap-documents/tools/tools/app/webpack.cjs")(__dirnam
 
 `web/web.mjs` and the shims are adapted from app-pdf-form-editor and the browser demo of abap2UI5; `web/LICENSE` is their notice.
 
-`node --test tools/app/test/*.test.mjs` at the root of this repository runs the tests of the scripts.
+`npm test` at the root of this repository runs the tests of the scripts.

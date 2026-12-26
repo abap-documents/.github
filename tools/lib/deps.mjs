@@ -23,6 +23,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { scan } from '../jsonc.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const write = process.argv.includes('--write');
@@ -32,41 +33,6 @@ const upstream = read('.github/upstream.json');
 const downports = read('.github/702.json');
 const OWN = 'https://github.com/abap-documents/';
 const url = (name, value) => (typeof value === 'string' ? OWN + name : value.url);
-
-// where the comments are and where the array of "dependencies" is: one pass
-// over the text that knows strings
-function scan(text) {
-  let plain = '';
-  let array = null;
-  let depth = 0;
-  let key = null;
-  for (let i = 0; i < text.length; i++) {
-    const ch = text[i];
-    if (ch === '"') {
-      let j = i + 1;
-      while (text[j] !== '"') j += text[j] === '\\' ? 2 : 1;
-      const string = text.slice(i, j + 1);
-      if (depth === 1 && /^\s*:/.test(text.slice(j + 1))) key = JSON.parse(string);
-      plain += string;
-      i = j;
-    } else if (ch === '/' && text[i + 1] === '/') {
-      while (i < text.length && text[i] !== '\n') i++;
-      plain += '\n';
-    } else if (ch === '/' && text[i + 1] === '*') {
-      i = text.indexOf('*/', i) + 1;
-    } else {
-      if (ch === '[' || ch === '{') {
-        if (ch === '[' && depth === 1 && key === 'dependencies' && !array) array = { start: i, depth };
-        depth++;
-      } else if (ch === ']' || ch === '}') {
-        depth--;
-        if (array && array.end === undefined && depth === array.depth) array.end = i + 1;
-      }
-      plain += ch;
-    }
-  }
-  return { config: JSON.parse(plain), array };
-}
 
 function expected(file, config) {
   const up = path.dirname(file) === '.' ? '' : `/${path.relative(path.dirname(file), '.').split(path.sep).join('/')}`;
@@ -102,7 +68,12 @@ if (fs.existsSync('.github/abaplint')) {
 let different = 0;
 for (const file of files) {
   const text = fs.readFileSync(file, 'utf8');
-  const { config, array } = scan(text);
+  let config, array;
+  try {
+    ({ config, array } = scan(text));
+  } catch (error) {
+    throw new Error(`adoc-deps: ${file} cannot be read: ${error.message}`);
+  }
   if (!array) continue;
   const list = expected(file, config);
   if (canonical(list) === canonical(config.dependencies)) continue;

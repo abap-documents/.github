@@ -27,13 +27,27 @@ if (unit || web) {
 }
 for (const [name, {url, commit}] of Object.entries(pins)) {
   const dir = ".deps/" + name;
+  if (!/^[0-9a-f]{40}$/.test(commit ?? "")) {
+    console.error(`adoc-app-deps: ${name} has no full commit in .github/upstream.json`);
+    process.exit(1);
+  }
   if (!fs.existsSync(dir + "/.git")) {
     fs.mkdirSync(dir, {recursive:true});
     run("git", ["init","-q"],dir);
   }
   if (!fs.existsSync(dir+"/src") || execFileSync("git", ["rev-parse","HEAD"],{cwd:dir,encoding:"utf8"}).trim() !== commit) {
-    run("git", ["fetch","--depth=1",url,commit],dir);
+    // a network hiccup is not a red test: try three times
+    for (let attempt = 1; ; attempt++) {
+      try {
+        run("git", ["fetch","--depth=1",url,commit],dir);
+        break;
+      } catch (error) {
+        if (attempt === 3) throw error;
+      }
+    }
     run("git", ["checkout","--detach","FETCH_HEAD"],dir);
+    // git leaves the ignored build of the framework in place: it is the one of the old commit
+    fs.rmSync(dir+"/node/output", {recursive:true, force:true});
   }
   if ((!unit && !web) || name === "sap" || name === "abap2UI5") continue;
   const src = dir + (name === "ui-toolkit" ? "/src/00" : "/src");
