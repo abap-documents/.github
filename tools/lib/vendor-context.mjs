@@ -115,7 +115,8 @@ function trim(copy) {
       continue;
     }
     let j = i;
-    while (!/^\s*ENDMETHOD\s*\./i.test(implementation[j])) j++;
+    while (j < implementation.length && !/^\s*ENDMETHOD\s*\./i.test(implementation[j])) j++;
+    if (j === implementation.length) throw new Error(`adoc-vendor-context: METHOD ${m[1]} of ${copy.master} has no ENDMETHOD`);
     const chunk = { lines: implementation.slice(i, j + 1), method: m[1].toLowerCase() };
     methods.set(chunk.method, chunk);
     implChunks.push(chunk);

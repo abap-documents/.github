@@ -20,6 +20,9 @@ const TYPES = {
   ".css": "text/css; charset=utf-8",
   ".json": "application/json",
   ".wasm": "application/wasm",
+  ".svg": "image/svg+xml",
+  ".png": "image/png",
+  ".pdf": "application/pdf",
 };
 
 export function base(web = process.cwd()) {
@@ -30,8 +33,14 @@ export function serve(port, web = process.cwd()) {
   const BUILD = path.join(web, "build") + path.sep;
   const BASE = base(web);
   const server = http.createServer((request, response) => {
-    const pathname = new URL(request.url, "http://localhost").pathname;
-    const file = path.join(BUILD, pathname.startsWith(BASE) ? pathname.slice(BASE.length) || "index.html" : "\0");
+    let pathname;
+    try {
+      pathname = decodeURIComponent(new URL("http://localhost" + request.url).pathname);
+    } catch {
+      pathname = "\0";
+    }
+    // a folder answers with its index.html
+    const file = path.join(BUILD, pathname.startsWith(BASE) ? pathname.slice(BASE.length).replace(/(^|\/)$/, "$1index.html") : "\0");
     if (!file.startsWith(BUILD) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) {
       response.statusCode = 404;
       response.end();
@@ -40,10 +49,13 @@ export function serve(port, web = process.cwd()) {
     response.setHeader("Content-Type", TYPES[path.extname(file)] || "application/octet-stream");
     fs.createReadStream(file).pipe(response);
   });
-  return new Promise((resolve) => server.listen(port, "127.0.0.1", () => resolve(server)));
+  return new Promise((resolve, reject) => {
+    server.once("error", reject);
+    server.listen(port, "127.0.0.1", () => resolve(server));
+  });
 }
 
-if (fs.realpathSync(process.argv[1]) === fileURLToPath(import.meta.url)) {
+if (process.argv[1] && fs.realpathSync(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const port = Number(process.env.PORT || 8081);
   await serve(port);
   console.log(`Serving ./build on http://127.0.0.1:${port}${base()}`);

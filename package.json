@@ -2,9 +2,20 @@
   "name": "@abap-documents/tools",
   "version": "0.1.0",
   "description": "Build and test scripts the repositories of abap-documents share",
+  "homepage": "https://github.com/abap-documents/.github#shared-tools",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abap-documents/.github.git"
+  },
   "license": "MIT",
   "private": true,
   "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test \"tools/**/*.test.mjs\""
+  },
   "files": [
     "tools/"
   ],
