@@ -27,6 +27,11 @@ jobs:
 
     - name: Push the downported source to the branch 702
       run: |
+        # an old run started again would put 702 back behind main
+        if [ "$(git ls-remote origin "$GITHUB_REF" | cut -f1)" != "$GITHUB_SHA" ]; then
+          echo "::notice::$GITHUB_REF_NAME has moved on from $GITHUB_SHA - its own run writes the branch 702"
+          exit 0
+        fi
         git config user.name 'github-actions[bot]'
         git config user.email 'github-actions[bot]@users.noreply.github.com'
         git checkout -B 702
